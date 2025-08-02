@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="C:\lazarus\fpc\3.2.2\bin\x86_64-win64\fpc.exe" Date="1525897257"/>
+  <Params Value="-MObjFPC -Scghi -O1 -gw3 -gl -l -vewnhibq &quot;-FiC:\Users\manum\Desktop\manuel\cursos\Estructura de datos Lab\Datos Linux\Tarea2\lib\x86_64-win64&quot; &quot;-FuC:\Users\manum\Desktop\manuel\cursos\Estructura de datos Lab\Datos Linux\Tarea2\&quot; &quot;-FUC:\Users\manum\Desktop\manuel\cursos\Estructura de datos Lab\Datos Linux\Tarea2\lib\x86_64-win64\&quot; &quot;-FEC:\Users\manum\Desktop\manuel\cursos\Estructura de datos Lab\Datos Linux\Tarea2\&quot; &quot;-oC:\Users\manum\Desktop\manuel\cursos\Estructura de datos Lab\Datos Linux\Tarea2\tarea2.exe&quot; tarea2.lpr"/>
+</CONFIG>

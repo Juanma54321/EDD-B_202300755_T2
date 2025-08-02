@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <Compiler Value="/usr/bin/fpc" Date="1704440408"/>
+  <Params Value=" -MObjFPC -Scghi -Cg -O1 -g -gl -l -vewnhibq -Fi/home/oem/Desktop/Tarea2/lib/x86_64-linux -Fu/home/oem/Desktop/Tarea2/ -FU/home/oem/Desktop/Tarea2/lib/x86_64-linux/ -FE/home/oem/Desktop/Tarea2/ -o/home/oem/Desktop/Tarea2/tarea2 tarea2.lpr"/>
+</CONFIG>
